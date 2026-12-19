@@ -20,7 +20,13 @@ body{
 /* Headings use Montserrat */
 h1,h2,h3,h4,h5,h6{font-family:'Montserrat',sans-serif;color:var(--dark);margin-top:0}
 .container{max-width:var(--max-width);margin:0 auto;padding:0 20px}
-.site-header{background:#fff;border-bottom:1px solid #eee}
+.site-header{
+  position:sticky;
+  top:0;
+  z-index:1000;
+  background:#fff;
+  border-bottom:1px solid #eee;
+}
 .header-inner{display:flex;align-items:center;justify-content:space-between;padding:18px 0;position:relative}
 .logo{display:flex;align-items:center;gap:12px}
 .main-nav{display:flex;gap:18px;align-items:center}
