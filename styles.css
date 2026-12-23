@@ -44,7 +44,7 @@ h1,h2,h3,h4,h5,h6{font-family:'Montserrat',sans-serif;color:var(--dark);margin-t
 .nav-toggle .hamburger::after{top:7px}
 
 .hero{position:relative;overflow:hidden;padding:60px 0 40px}
-.hero-bg{position:absolute;left:0;right:0;top:0;height:100%;background:linear-gradient(135deg,rgba(39,174,96,0.15) 0%, rgba(39,174,96,0.55) 45%), url('images/chapamijoaboutus small.mp4') center/cover no-repeat;filter:contrast(1.05);opacity:1}
+.hero-bg{position:absolute;left:0;right:0;top:0;height:100%;background:linear-gradient(135deg,rgba(39,174,96,0.15) 0%, rgba(39,174,96,0.55) 45%), url('images/chapamijohero.jpg') center/cover no-repeat;filter:contrast(1.05);opacity:1}
 .hero-content{position:relative;color:var(--white);padding:80px 20px}
 .hero h1{font-family:'Montserrat',sans-serif;font-size:36px;margin:0 0 10px;color:var(--white)}
 .hero h1 span{display:block;font-weight:700;font-size:42px}
